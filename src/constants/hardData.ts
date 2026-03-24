@@ -1,0 +1,1 @@
+export const fontSizeList = [12, 14, 18, 22, 26, 32, 38, 46, 56]
